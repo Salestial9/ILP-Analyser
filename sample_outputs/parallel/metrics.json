@@ -1,0 +1,13 @@
+{
+  "total_instructions": 5000,
+  "critical_path_cycles": 1,
+  "theoretical_ilp": 5000.0000,
+  "hw_reorder_ilp": 5000.0000,
+  "sw_reorder_ilp": 3.9809,
+  "raw_count": 7251,
+  "war_count": 4421,
+  "waw_count": 5714,
+  "mem_dep_count": 110,
+  "dependency_density": 3.4772,
+  "max_parallelism": 5000
+}
